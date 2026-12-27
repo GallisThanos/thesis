@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="el">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Πτυχιακή εργασία για την ανάλυση ακουστικών χαρακτηριστικών και την υποστήριξη της μουσικής μίξης.">
+  <title>Ανάλυση Ακουστικών Χαρακτηριστικών | Πτυχιακή Εργασία</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="#top">ΠΤΥΧΙΑΚΗ ΕΡΓΑΣΙΑ</a><nav><a href="#about">Αντικείμενο</a><a href="#method">Μεθοδολογία</a><a href="#study">Αξιολόγηση</a><a href="#results">Αποτελέσματα</a></nav></div></header>
+<main id="top">
+<section class="hero"><div class="wrap">
+<p class="eyebrow">ΙΟΝΙΟ ΠΑΝΕΠΙΣΤΗΜΙΟ · ΤΜΗΜΑ ΠΛΗΡΟΦΟΡΙΚΗΣ</p>
+<h1>Συγκριτική Ανάλυση Χαρακτηριστικών και Στατιστική Επικύρωση Αυτοματοποιημένων Συστημάτων Αξιολόγησης Μίξης Ήχου</h1>
+<p class="lead">Ανάπτυξη και πειραματική αξιολόγηση υπολογιστικού εργαλείου που αναλύει ακουστικά χαρακτηριστικά και παρέχει υποστηρικτικές κατευθύνσεις για τη διαδικασία μουσικής μίξης.</p>
+<a class="button" href="#about">Παρουσίαση εργασίας</a>
+<a class="plain-link" href="https://github.com/GallisThanos/thesis" target="_blank" rel="noopener">Πηγαίος κώδικας ↗</a>
+</div></section>
+<section class="section wrap narrow" id="about">
+<p class="eyebrow">01 / ΑΝΤΙΚΕΙΜΕΝΟ</p><h2>Το ερευνητικό αντικείμενο</h2>
+<p class="lead">Η εργασία διερευνά πώς τεχνικές ανάλυσης ψηφιακού ήχου μπορούν να αξιοποιηθούν ως εργαλείο υποστήριξης κατά την αξιολόγηση μιας μουσικής μίξης.</p>
+<div class="question"><small>ΕΡΕΥΝΗΤΙΚΟ ΕΡΩΤΗΜΑ</small><p>Σε ποιον βαθμό μπορούν υπολογιστικά εργαλεία ανάλυσης ήχου να συμβάλουν υποστηρικτικά στη βελτίωση ενός μουσικού ηχητικού αποτελέσματος;</p></div>
+<p>Το σύστημα συγκρίνει χαρακτηριστικά μιας υπό εξέταση μίξης με ένα προφίλ αναφοράς που προκύπτει από επαγγελματικές μίξεις. Στόχος είναι να προσφέρει μετρήσιμες ενδείξεις και οργανωμένες παρατηρήσεις, όχι να αντικαταστήσει την κρίση του μηχανικού ήχου.</p>
+</section>
+<section class="section muted" id="method"><div class="wrap">
+<p class="eyebrow">02 / ΜΕΘΟΔΟΛΟΓΙΑ</p><h2>Από την ανάλυση στην υποστηρικτική πρόταση</h2>
+<p class="lead">Η διαδικασία βασίζεται στην εξαγωγή χαρακτηριστικών, στη σύγκριση με το προφίλ αναφοράς και στην ερμηνεία των αποκλίσεων.</p>
+<div class="grid four">
+<article><b>01</b><h3>Είσοδος ήχου</h3><p>Φόρτωση της μίξης προς αξιολόγηση.</p></article>
+<article><b>02</b><h3>Εξαγωγή χαρακτηριστικών</h3><p>Υπολογισμός μετρήσεων έντασης, φάσματος, στερεοφωνίας και χρονικής συμπεριφοράς.</p></article>
+<article><b>03</b><h3>Προφίλ αναφοράς</h3><p>Συγκέντρωση χαρακτηριστικών από μίξεις αναφοράς.</p></article>
+<article><b>04</b><h3>Ερμηνεία αποκλίσεων</h3><p>Εκτίμηση σοβαρότητας και παραγωγή κανoνοκεντρικών παρατηρήσεων.</p></article>
+</div>
+<div class="grid two features">
+<article><h3>Ένταση &amp; δυναμική</h3><p>Integrated LUFS, Momentary LUFS, Crest Factor και RMS.</p></article>
+<article><h3>Φασματικά χαρακτηριστικά</h3><p>Spectral Centroid, Bandwidth, Rolloff και αναλογίες ενεργειακών περιοχών.</p></article>
+<article><h3>Στερεοφωνική εικόνα</h3><p>Stereo Width, συσχέτιση καναλιών και Mid/Side ratio.</p></article>
+<article><h3>Χρονικά χαρακτηριστικά</h3><p>Transient Density και Zero Crossing Rate.</p></article>
+</div>
+<p class="note">Οι μετρήσεις, οι βαθμοί σοβαρότητας και οι κανόνες ερμηνείας καθορίζονται από το σύστημα. Το γλωσσικό μοντέλο χρησιμοποιείται προαιρετικά μόνο για τη διατύπωση των ήδη παραγόμενων παρατηρήσεων.</p>
+</div></section>
+<section class="section wrap" id="study"><p class="eyebrow">03 / ΠΕΙΡΑΜΑΤΙΚΗ ΑΞΙΟΛΟΓΗΣΗ</p><h2>Σχεδιασμός πειράματος</h2>
+<div class="study"><div><p>Η πειραματική διαδικασία περιλαμβάνει τρία μουσικά παραδείγματα διαφορετικού ύφους. Για κάθε παράδειγμα δημιουργήθηκαν δύο εκδοχές: μία μίξη χωρίς υποστήριξη του συστήματος και μία μίξη με τη χρήση των προτάσεών του.</p><p>Οι συμμετέχοντες άκουσαν τα ζεύγη και αξιολόγησαν την προτίμησή τους και την αντιλαμβανόμενη ποιότητα μέσω ερωτηματολογίου.</p></div>
+<div class="stats"><div><strong>50</strong><span>έγκυρες συμμετοχές</span></div><div><strong>3</strong><span>μουσικά παραδείγματα</span></div><div><strong>6</strong><span>ηχητικά αποσπάσματα</span></div></div></div>
+<ul class="examples"><li><span>POP-ROCK</span>Actions – Devil's Words</li><li><span>BALLAD</span>James May – If You Say</li><li><span>INSTRUMENTAL JAZZ</span>Zwiepack – Summertime</li></ul>
+</section>
+<section class="section muted" id="results"><div class="wrap"><p class="eyebrow">04 / ΑΠΟΤΕΛΕΣΜΑΤΑ</p><h2>Μια μικτή εικόνα από τις ακροάσεις</h2><p class="lead">Ποσοστά προτίμησης και αξιολόγησης υψηλότερης ποιότητας για τη μίξη με υποστήριξη του συστήματος.</p>
+<div class="results">
+<article><h3>Παράδειγμα 1</h3><p class="sub">Actions – Devil's Words</p><label>Προτίμηση <b>58%</b></label><div class="bar"><i style="width:58%"></i></div><label>Ποιότητα <b>66%</b></label><div class="bar"><i style="width:66%"></i></div></article>
+<article><h3>Παράδειγμα 2</h3><p class="sub">James May – If You Say</p><label>Προτίμηση <b>50%</b></label><div class="bar"><i style="width:50%"></i></div><label>Ποιότητα <b>50%</b></label><div class="bar"><i style="width:50%"></i></div></article>
+<article><h3>Παράδειγμα 3</h3><p class="sub">Zwiepack – Summertime</p><label>Προτίμηση <b>42%</b></label><div class="bar"><i style="width:42%"></i></div><label>Ποιότητα <b>28%</b></label><div class="bar"><i style="width:28%"></i></div></article>
+</div>
+<p class="note">Τα ποσοστά αφορούν τις απαντήσεις υπέρ της μίξης που δημιουργήθηκε με υποστήριξη του συστήματος. Στο τρίτο παράδειγμα, 58% προτίμησε τη μίξη χωρίς υποστήριξη και 72% την αξιολόγησε ως υψηλότερης ποιότητας.</p>
+</div></section>
+<section class="section wrap narrow"><p class="eyebrow">05 / ΣΥΜΠΕΡΑΣΜΑΤΑ</p><h2>Υποστήριξη της ανθρώπινης κρίσης</h2>
+<p class="lead">Η αξιολόγηση δεν ανέδειξε καθολική υπεροχή της μίξης με υποστήριξη του συστήματος.</p>
+<p>Τα ευρήματα διαφοροποιούνται ανά μουσικό παράδειγμα: στο πρώτο παρατηρείται θετικότερη αξιολόγηση της υποστηριζόμενης μίξης, στο δεύτερο ισοδύναμη εικόνα, ενώ στο τρίτο υπερισχύει η μίξη χωρίς υποστήριξη. Η χρησιμότητα των υπολογιστικών ενδείξεων εξαρτάται από το ηχητικό και μουσικό πλαίσιο.</p>
+<p>Το σύστημα μπορεί να λειτουργήσει ως συμπληρωματικό εργαλείο ανάλυσης και λήψης αποφάσεων, χωρίς να υποκαθιστά την ακουστική κρίση και την εμπειρία του ανθρώπου.</p>
+</section>
+<section class="closing"><div class="wrap"><p class="eyebrow">ΠΗΓΑΙΟΣ ΚΩΔΙΚΑΣ &amp; ΥΛΙΚΟ</p><h2>Εξερευνήστε την υλοποίηση</h2><p>Ο κώδικας και η τεχνική τεκμηρίωση είναι διαθέσιμα στο αποθετήριο της εργασίας.</p><a class="button light" href="https://github.com/GallisThanos/thesis" target="_blank" rel="noopener">GitHub repository ↗</a></div></section>
+</main>
+<footer><div class="wrap foot"><span>Ιόνιο Πανεπιστήμιο · Τμήμα Πληροφορικής</span><span>Πτυχιακή εργασία · 2026</span></div></footer>
+</body></html>
